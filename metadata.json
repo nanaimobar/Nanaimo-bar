@@ -1,0 +1,6 @@
+{
+  "name": "Nanaimo Bar Landscaping",
+  "description": "Coastal Vancouver Island landscaping: lawn care, pruning & trimming, garden beds, seasonal cleaning, cedar fence installation, rock & gravel pathways, project gallery, and online booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
